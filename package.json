@@ -1,1 +1,14 @@
+{
+  "name": "junoon-fc-tactics-bot",
+  "version": "1.0.0",
+  "description": "JUNOON FC EA FC 27 Pro Clubs 3-5-2 Tactical Bot",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.26.4",
+    "dotenv": "^16.4.7"
+  }
+}
 
